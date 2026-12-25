@@ -1,0 +1,19 @@
+{
+  "name": "royal-chess-clock",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Royal Chess Clock - premium two-player chess clock packaged for Android with Capacitor.",
+  "scripts": {
+    "build": "node scripts/build-www.mjs",
+    "cap:add:android": "npx cap add android",
+    "cap:sync": "npx cap sync android",
+    "android:debug": "cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}

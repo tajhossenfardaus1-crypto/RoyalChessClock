@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Capacitor web build output
+www/
+
+# Android local/build files (platform is generated in CI unless committed)
+android/.gradle/
+android/local.properties
+android/app/build/
+android/build/
+android/capacitor-cordova-android-plugins/build/
+android/.idea/
+*.iml
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

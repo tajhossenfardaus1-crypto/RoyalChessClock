@@ -1,0 +1,8 @@
+{
+  "appId": "com.royalchess.clock",
+  "appName": "Royal Chess Clock",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
