@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Royal Chess Clock icon">
+  <defs>
+    <radialGradient id="bg" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#2a2418"/>
+      <stop offset="100%" stop-color="#0a0a0a"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3de84"/>
+      <stop offset="100%" stop-color="#b8891f"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="182" fill="none" stroke="#d4af37" stroke-width="14"/>
+  <circle cx="256" cy="256" r="156" fill="none" stroke="#8a6a2f" stroke-width="4"/>
+  <g fill="url(#gold)">
+    <path d="M166 332 L166 235 L212 286 L236 198 L256 160 L276 198 L300 286 L346 235 L346 332 Z"/>
+    <rect x="166" y="332" width="180" height="26" rx="4"/>
+    <circle cx="166" cy="228" r="10" fill="#f7e7a9"/>
+    <circle cx="236" cy="191" r="10" fill="#f7e7a9"/>
+    <circle cx="256" cy="152" r="12" fill="#f7e7a9"/>
+    <circle cx="276" cy="191" r="10" fill="#f7e7a9"/>
+    <circle cx="346" cy="228" r="10" fill="#f7e7a9"/>
+  </g>
+  <rect x="216" y="372" width="80" height="10" rx="5" fill="#a07c1a"/>
+</svg>
